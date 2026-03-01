@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xu iu dấu ♡</title>
+  <style>
+    body {
+      margin:0; height:100vh; 
+      background: linear-gradient(135deg, #0a0015, #5c0000, #1a0000);
+      display:flex; justify-content:center; align-items:center;
+      font-family:Arial, sans-serif; color:#fff; text-align:center;
+      overflow:hidden;
+    }
+    h1 { 
+      font-size:4rem; 
+      margin:15px; 
+      color: #ff69b4; 
+      text-shadow: 0 0 20px #ff1493, 0 0 40px #c71585;
+      animation:beat 1.8s infinite; 
+    }
+    p { 
+      font-size:1.5rem; 
+      max-width:85%; 
+      line-height:1.7; 
+      color: #ffb6c1;
+      background: rgba(0,0,0,0.4);
+      padding:20px;
+      border-radius:15px;
+    }
+    .name { color:#ff69b4; font-weight:bold; text-shadow:0 0 10px #ff1493; }
+    @keyframes beat { 
+      0%,100%{transform:scale(1);} 
+      50%{transform:scale(1.12);} 
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Xu iu dấu của anh ♡</h1>
+    <p>Anh vội lắm nên chỉ kịp làm cái này...<br>
+      Nhưng tim anh thì đập loạn xạ vì <span class="name">Xu</span> mỗi giây.<br><br>
+      Yêu Xu nhiều lắm luôn á! 💕❤️</p>
+  </div>
+  <script>
+    setInterval(() => {
+      let h = document.createElement('div');
+      h.innerHTML = Math.random() > 0.6 ? '❤️' : '💗';
+      h.style.position = 'absolute';
+      h.style.left = Math.random() * 100 + 'vw';
+      h.style.fontSize = (1.5 + Math.random() * 2.5) + 'rem';
+      h.style.opacity = '0.85';
+      h.style.pointerEvents = 'none';
+      h.style.animation = 'float ' + (6 + Math.random() * 5) + 's linear forwards';
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 12000);
+    }, 500);
+        </script>
+        <style>
+    @keyframes float {
+      0%   { transform: translateY(110vh) rotate(0deg); opacity:0; }
+      15%  { opacity:1; }
+      100% { transform: translateY(-150vh) rotate(720deg); opacity:0; }
+    }
+  </style>
+</body>
+</html>
